@@ -221,6 +221,3 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-Data/raw/
-
-Data/raw/vbpl_crawl/documents_raw.csv
