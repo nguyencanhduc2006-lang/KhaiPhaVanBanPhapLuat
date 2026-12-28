@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Khong dua file du lieu lon len GitHub
+Data/processed/provisions.csv
